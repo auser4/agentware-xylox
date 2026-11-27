@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+kill.switch
+.DS_Store
