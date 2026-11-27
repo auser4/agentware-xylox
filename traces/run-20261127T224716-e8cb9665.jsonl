@@ -1,0 +1,9 @@
+{"ts": "2026-11-27T22:47:16.475175+00:00", "run_id": "20261127T224716-e8cb9665", "seq": 0, "step": "run", "event": "start", "detail": {"mode": "demo", "symbol": "BTCUSDT", "llm": false}, "outcome": ""}
+{"ts": "2026-11-27T22:47:17.413163+00:00", "run_id": "20261127T224716-e8cb9665", "seq": 1, "step": "fetch", "event": "dvol", "detail": {"available": true}, "outcome": "ok"}
+{"ts": "2026-11-27T22:47:18.068731+00:00", "run_id": "20261127T224716-e8cb9665", "seq": 2, "step": "fetch", "event": "candles", "detail": {"available": true, "n": 120}, "outcome": "ok"}
+{"ts": "2026-11-27T22:47:18.594928+00:00", "run_id": "20261127T224716-e8cb9665", "seq": 3, "step": "fetch", "event": "index", "detail": {"available": true}, "outcome": "ok"}
+{"ts": "2026-11-27T22:47:21.632865+00:00", "run_id": "20261127T224716-e8cb9665", "seq": 4, "step": "fetch", "event": "gex", "detail": {"available": true}, "outcome": "ok"}
+{"ts": "2026-11-27T22:47:23.691357+00:00", "run_id": "20261127T224716-e8cb9665", "seq": 5, "step": "fetch", "event": "perp", "detail": {"available": true}, "outcome": "ok"}
+{"ts": "2026-11-27T22:47:23.691706+00:00", "run_id": "20261127T224716-e8cb9665", "seq": 6, "step": "analyse", "event": "offline", "detail": {"reason": "no LLM key configured — deterministic analysis"}, "outcome": ""}
+{"ts": "2026-11-27T22:47:23.691951+00:00", "run_id": "20261127T224716-e8cb9665", "seq": 7, "step": "validate", "event": "rr-gate", "detail": {"side": "NEUTRAL", "rr_computed": null}, "outcome": "ok"}
+{"ts": "2026-11-27T22:47:23.692016+00:00", "run_id": "20261127T224716-e8cb9665", "seq": 8, "step": "run", "event": "end", "detail": {"side": "NEUTRAL", "events": 8}, "outcome": "ok"}

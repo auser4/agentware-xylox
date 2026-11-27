@@ -1,0 +1,2 @@
+{"ts": "2026-11-27T22:46:47.620405+00:00", "run_id": "20261127T224647-7f48f281", "seq": 0, "step": "run", "event": "start", "detail": {"mode": "demo", "symbol": "BTCUSDT", "llm": false}, "outcome": ""}
+{"ts": "2026-11-27T22:46:47.620678+00:00", "run_id": "20261127T224647-7f48f281", "seq": 1, "step": "run", "event": "halted", "detail": {"reason": "Kill switch active, halting at step 'fetch'. Unset XYLOX_KILL_SWITCH or remove kill.switch to resume."}, "outcome": "halted by kill switch"}

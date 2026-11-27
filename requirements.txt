@@ -1,0 +1,3 @@
+# No third-party dependencies: Python 3.10+ standard library only.
+# This keeps `python3 -m agent.main demo` runnable for the judges with
+# zero install steps and zero credentials.
