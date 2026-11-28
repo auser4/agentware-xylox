@@ -22,7 +22,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from agent import analysis, config, guardrails, llm, prompts  # noqa: E402
+from agent import analysis, config, display, guardrails, llm, prompts  # noqa: E402
 from agent.trace import TraceWriter  # noqa: E402
 from data import get_candles, get_dvol, get_gex, get_index_price, get_perp_context  # noqa: E402
 
@@ -126,6 +126,8 @@ def cmd_demo(symbol: str) -> int:
     trace.event("run", "end", {"side": signal.get("side"),
                                "events": trace.count}, "ok")
     print(json.dumps(signal, indent=2, ensure_ascii=False))
+    print()
+    print(display.render_summary(signal, color=sys.stdout.isatty()))
     print(f"\nTrace: {trace.path} ({trace.count} events)")
     return 0
 
