@@ -27,7 +27,7 @@ outside an allowlist.
 
 ```bash
 python3 --version   # 3.10+; no third-party packages needed (stdlib only)
-git clone <this repo>
+git clone https://github.com/auser4/agentware-xylox.git
 cd agentware-xylox
 
 # One full unattended demo run (offline analysis, no LLM key needed):
